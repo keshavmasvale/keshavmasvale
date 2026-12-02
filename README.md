@@ -17,13 +17,15 @@
 
 ## 🌟 About Me
 
+<img src="phone-animation.svg" align="right" width="260" alt="App Showcase — FitBeast · NewsFlutter · ToDo"/>
+
 ```dart
 class KeshavMasvale {
   final String name     = "Keshav Masvale";
   final String role     = "Platform Engineer";
   final String location = "Pune, Maharashtra, India";
   final String company  = "Rosche Systems Pvt. Ltd";
-  final String edu      = "B.Sc. CSE · Zeal College of Engineering (2022–25)";
+  final String edu      = "BE · Zeal College of Engineering (2021–25)";
 
   final List<String> coreStack = ["Flutter", "Dart", "Firebase", "Java", "Laravel"];
   final String passion         = "Beautiful, scalable mobile experiences";
