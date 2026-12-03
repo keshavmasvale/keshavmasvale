@@ -89,15 +89,9 @@ class KeshavMasvale {
 
 <div align="center">
 
-<!-- 
-  NOTE: Replace YOUR_VERCEL_URL below with your own deployed instance.
-  Steps: fork github.com/anuraghazra/github-readme-stats → deploy to vercel.com (free) → add PAT_1 env var
-  Takes 5 mins. Until then these cards show on vercel's shared server which may rate-limit.
--->
-
-<img src="https://github-readme-stats.vercel.app/api?username=keshavmasvale&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=E94560&icon_color=58A6FF&text_color=C9D1D9&count_private=true" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=keshavmasvale&theme=radical" height="165"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keshavmasvale&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E94560&text_color=C9D1D9&langs_count=6" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=keshavmasvale&theme=radical" height="165"/>
 
 <br/>
 
@@ -127,7 +121,7 @@ class KeshavMasvale {
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Keshavmasvale9075@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keshavmasvale)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshav-masvale-372bba250/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshav-masvale-platform-engineer/)
 
 </div>
 
