@@ -1,87 +1,101 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Keshav%20Masvale&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Platform%20Engineer%20%7C%20Mobile%20App%20Craftsman%20%7C%20Pune%2C%20India&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,55:24283B,100:38BDAE&height=210&section=header&text=Keshav%20Masvale&fontSize=52&fontColor=C0CAF5&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Mobile%20App%20Engineer%20%C2%B7%20Flutter%20%C2%B7%20Laravel%20%C2%B7%20Firebase&descAlignY=58&descSize=17" width="100%"/>
 
-<!-- TYPING ANIMATION — emojis removed from URL to avoid breakage -->
+<!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=E94560&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Keshav+Masvale;Flutter+%26+Dart+Developer;Mobile+App+Craftsman;Full+Stack+Developer;Platform+Engineer+%40+Rosche+Systems;1%2C318+Contributions+and+Counting!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDAE&center=true&vCenter=true&width=620&lines=Full+Stack+Mobile+App+Engineer;Building+Tendon+-+tendon.fit;Flutter+%2B+Laravel+%2B+Firebase;From+UI+to+API+to+Play+Store;Platform+Engineer+%40+Rosche+Systems" alt="Typing SVG"/>
 </a>
 
-<!-- PROFILE VIEWS -->
-<img src="https://komarev.com/ghpvc/?username=keshavmasvale&color=e94560&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+<br/>
+
+<a href="https://tendon.fit"><img src="https://img.shields.io/badge/Now%20building-Tendon-38BDAE?style=for-the-badge&labelColor=1A1B27" alt="Now building Tendon"/></a>
+<img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-70A5FD?style=for-the-badge&labelColor=1A1B27" alt="Pune, India"/>
+<img src="https://komarev.com/ghpvc/?username=keshavmasvale&color=BB9AF7&style=for-the-badge&label=Profile+Views&labelColor=1A1B27" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 🌟 About Me
+## 👨‍💻 About Me
 
-<img src="phone-animation.svg" align="right" width="260" alt="App Showcase — FitBeast · NewsFlutter · ToDo"/>
+<img src="phone-animation.svg" align="right" width="260" alt="App showcase: Tendon, FitBeast, NewsFlutter, ToDo"/>
 
 ```dart
-class KeshavMasvale {
-  final String name     = "Keshav Masvale";
-  final String role     = "Platform Engineer";
-  final String location = "Pune, Maharashtra, India";
-  final String company  = "Rosche Systems Pvt. Ltd";
-  final String edu      = "BE · Zeal College of Engineering (2021–25)";
+class KeshavMasvale extends FullStackEngineer {
+  final role      = "Full Stack Mobile App Engineer";
+  final company   = "Rosche Systems Pvt. Ltd · Platform Engineer";
+  final location  = "Pune, Maharashtra, India";
+  final education = "BE · Zeal College of Engineering (2021–25)";
 
-  final List<String> coreStack = ["Flutter", "Dart", "Firebase", "Java", "Laravel"];
-  final String passion         = "Beautiful, scalable mobile experiences";
-  final String openTo          = "Collaborations & Freelance Projects";
+  final building  = "Tendon — a fitness app (tendon.fit)";
+
+  final stack = {
+    "mobile"  : ["Flutter", "Dart", "Android"],
+    "backend" : ["Laravel", "PHP", "Java", "REST APIs"],
+    "data"    : ["Firebase", "SQLite"],
+    "shipping": ["Git", "Docker", "Google Play Console"],
+  };
+
+  final openTo = ["Collaborations", "Freelance projects"];
 }
 ```
+
+**What I do, end to end**
+
+- 📱 **Mobile** — pixel-perfect Flutter apps with clean state management and offline-first data
+- 🧩 **Backend** — Laravel and Firebase APIs, auth, payments and admin panels
+- 🚀 **Shipping** — builds, store listings and releases on Google Play
+
+<br clear="right"/>
 
 ---
 
 ## 🛠️ Tech Stack
 
-**📱 Mobile & UI**
+<div align="center">
 
-[![Flutter](https://skillicons.dev/icons?i=flutter)](https://flutter.dev)
-[![Dart](https://skillicons.dev/icons?i=dart)](https://dart.dev)
-[![Android](https://skillicons.dev/icons?i=androidstudio)](https://developer.android.com/studio)
+| Mobile | Backend | Data & Cloud | Tools |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" height="44"/> | <img src="https://skillicons.dev/icons?i=laravel,php,java&theme=dark" height="44"/> | <img src="https://skillicons.dev/icons?i=firebase,sqlite&theme=dark" height="44"/> | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma&theme=dark" height="44"/> |
 
-**💻 Languages & Backend**
-
-[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com)
-[![Laravel](https://skillicons.dev/icons?i=laravel)](https://laravel.com)
-[![PHP](https://skillicons.dev/icons?i=php)](https://www.php.net)
-
-**🗄️ Database & Cloud**
-
-[![Firebase](https://skillicons.dev/icons?i=firebase)](https://firebase.google.com)
-[![SQLite](https://skillicons.dev/icons?i=sqlite)](https://www.sqlite.org)
-
-**⚙️ Dev Tools**
-
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com)
-[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com)
-[![Figma](https://skillicons.dev/icons?i=figma)](https://figma.com)
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-| 🏷️ Project | 📄 Description | 🛠️ Stack |
+<table>
+<tr>
+<td width="100%" colspan="2">
+
+### 💪 [Tendon](https://tendon.fit) &nbsp; ![Status](https://img.shields.io/badge/-In%20active%20development-38BDAE?style=flat-square&labelColor=1A1B27)
+A full stack fitness app I'm building end to end: Flutter on the front, a Laravel API on the back, shipped to Google Play.
+
+![Flutter](https://img.shields.io/badge/Flutter-1A1B27?style=flat-square&logo=flutter&logoColor=70A5FD) ![Laravel](https://img.shields.io/badge/Laravel-1A1B27?style=flat-square&logo=laravel&logoColor=F7768E) ![Docker](https://img.shields.io/badge/Docker-1A1B27?style=flat-square&logo=docker&logoColor=70A5FD) ![Google Play](https://img.shields.io/badge/Google%20Play-1A1B27?style=flat-square&logo=googleplay&logoColor=38BDAE)
+
+</td>
+</tr>
+</table>
+
+| Project | What it does | Stack |
 |---|---|---|
-| 💪 **FitBeast** | Fitness tracker with BMI-based diet plans, daily reports & community social feed with group challenges | Flutter · Firebase · Dart |
-| 🏢 **Gromage Infotech** | Full B2B app — WhatsApp bulk messaging, digital business cards, super admin panel & payment gateway | Flutter · Firebase · Razorpay |
-| 🌾 **Krushi Sahayak** | Agricultural assistant — crop info, weather forecasts, market prices & community posts for farmers | Java · JavaFX · Firebase |
-| 📰 **News App** | Real-time news aggregator with dynamic categories, clean cross-platform UI via REST API integration | Flutter · REST API · Dart |
-| ✅ **Advanced To-Do App** | Robust task manager with full local persistence using SQFlite, Stateful Widgets & offline-first architecture | Flutter · SQLite · Dart |
+| 🔥 **FitBeast** | Fitness tracker with BMI-based diet plans, daily reports and a community feed with group challenges | Flutter · Firebase |
+| 🏢 **Gromage Infotech** | B2B app with WhatsApp bulk messaging, digital business cards, a super admin panel and payments | Flutter · Firebase · Razorpay |
+| 🌾 **Krushi Sahayak** | Farmer assistant with crop info, weather forecasts, market prices and community posts | Java · JavaFX · Firebase |
+| 📰 **NewsFlutter** | Real-time news aggregator with dynamic categories over a REST API | Flutter · REST API |
+| ✅ **Advanced To-Do** | Offline-first task manager with full local persistence | Flutter · SQLite |
 
 ---
 
-## 💼 Work Experience
+## 💼 Experience
 
-**🏢 Rosche Systems Pvt. Ltd** · Platform Engineer · *Jun 2025 – Present · Pune* ![Active](https://img.shields.io/badge/-Active-27ae60?style=flat-square) ![Full-time](https://img.shields.io/badge/-Full--time-e94560?style=flat-square)
-
-**🏢 Lean Product Studio Pvt. Ltd** · Flutter Developer Intern · *Jan 2025 – May 2025 · Pune* ![Internship](https://img.shields.io/badge/-Internship-58a6ff?style=flat-square)
-
-**🏢 Biencaps Systems Pvt. Ltd** · Flutter Developer Intern · *Feb 2024 – Jun 2024* ![Internship](https://img.shields.io/badge/-Internship-58a6ff?style=flat-square)
+| | Role | Company | When |
+|:---:|---|---|---|
+| 🟢 | **Platform Engineer** | Rosche Systems Pvt. Ltd · Pune | Jun 2025 – Present |
+| 🔵 | Flutter Developer Intern | Lean Product Studio Pvt. Ltd · Pune | Jan 2025 – May 2025 |
+| 🔵 | Flutter Developer Intern | Biencaps Systems Pvt. Ltd | Feb 2024 – Jun 2024 |
 
 ---
 
@@ -89,29 +103,43 @@ class KeshavMasvale {
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=keshavmasvale&theme=radical" height="165"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=keshavmasvale&theme=radical" height="165"/>
+<!-- Generated daily by .github/workflows/profile-assets.yml -->
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%"/>
 
-<br/>
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%"/>
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=keshavmasvale&theme=radical&hide_border=true&background=0D1117&ring=E94560&fire=FF6B9D&currStreakLabel=58A6FF" width="60%"/>
+<img src="https://streak-stats.demolab.com?user=keshavmasvale&theme=tokyonight&hide_border=true&background=1A1B27&ring=38BDAE&fire=70A5FD&currStreakLabel=38BDAE" width="70%" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=keshavmasvale&theme=radical&no-frame=true&no-bg=true&margin-w=5" width="100%"/>
+
+<!-- Generated in this repo by GitHub Actions, so it never shows a broken image -->
+<img src="./metrics/achievements.svg" width="100%" alt="GitHub achievements"/>
+
 </div>
 
 ---
 
-## 🎯 When I'm Not Coding
+## 🐍 Contribution Graph
 
-🏊 Swimming &nbsp;|&nbsp; 🥾 Trekking &nbsp;|&nbsp; 🏃 Kho-Kho
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keshavmasvale/keshavmasvale/output/github-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/keshavmasvale/keshavmasvale/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+</picture>
+</div>
+
+---
+
+## 🎯 Off the Keyboard
+
+🏊 Swimming &nbsp;·&nbsp; 🥾 Trekking &nbsp;·&nbsp; 🏃 Kho-Kho
 
 ---
 
@@ -119,15 +147,16 @@ class KeshavMasvale {
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Keshavmasvale9075@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keshavmasvale)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshav-masvale-platform-engineer/)
+[![Gmail](https://img.shields.io/badge/Gmail-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E)](mailto:Keshavmasvale9075@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=70A5FD)](https://www.linkedin.com/in/keshav-masvale-platform-engineer/)
+[![GitHub](https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5)](https://github.com/keshavmasvale)
+[![Tendon](https://img.shields.io/badge/tendon.fit-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=38BDAE)](https://tendon.fit)
 
-</div>
+<br/>
 
-<div align="center">
-  <i>"First, solve the problem. Then, write the code."</i>
+<i>"First, solve the problem. Then, write the code."</i>
+
 </div>
 
 <!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,55:24283B,100:38BDAE&height=110&section=footer" width="100%"/>
